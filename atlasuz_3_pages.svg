@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="2700" viewBox="0 0 1440 2700">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#EFF6FF"/><stop offset="1" stop-color="#F5F3FF"/></linearGradient>
+ <filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="12" flood-color="#1E3A8A" flood-opacity=".10"/></filter>
+ <style>
+ .u{font-family:Inter,Arial,sans-serif;fill:#172554}.mut{fill:#7182A5}.blue{fill:#2563EB}
+ .h1{font-size:43px;font-weight:800}.h2{font-size:26px;font-weight:750}.body{font-size:18px}.sm{font-size:15px}.xs{font-size:13px}
+ .card{fill:#fff;stroke:#E1E9F8;stroke-width:1.5}.nav{font-size:17px;font-weight:650}.btn{fill:#2563EB}.bt{fill:#fff;font-size:16px;font-weight:700}
+ </style>
+</defs>
+<!-- Page 1 -->
+<rect width="1440" height="900" fill="url(#bg)"/><rect x="55" y="38" width="1330" height="824" rx="28" fill="#fff" stroke="#DFE8F7"/>
+<g class="u">
+ <circle cx="105" cy="91" r="27" fill="#2563EB"/><path d="M91 91h28M105 77v28" stroke="#fff" stroke-width="4" stroke-linecap="round"/><text x="148" y="99" font-size="25" font-weight="800">ATLAS<span fill="#2563EB">.UZ</span></text>
+ <text x="730" y="97" class="nav blue">Bosh sahifa</text><text x="865" y="97" class="nav">Xarita</text><text x="970" y="97" class="nav">Hududlar</text><text x="1090" y="97" class="nav">Biz haqimizda</text>
+ <rect x="1240" y="65" width="112" height="48" rx="13" class="btn"/><text x="1265" y="95" class="bt">Kirish</text>
+ <text x="100" y="205" class="xs blue" font-weight="700">INTERAKTIV GEOGRAFIYA</text><text x="100" y="270" class="h1">Dunyoni xaritada</text><text x="100" y="322" class="h1">kashf eting!</text>
+ <text x="100" y="370" class="body mut">Davlatlar, poytaxtlar va tabiat mo‘jizalarini</text><text x="100" y="399" class="body mut">qiziqarli xarita orqali o‘rganing.</text>
+ <rect x="100" y="440" width="185" height="52" rx="13" class="btn"/><text x="131" y="473" class="bt">Xaritani ochish</text>
+ <rect x="100" y="530" width="530" height="210" rx="20" class="card" filter="url(#sh)"/>
+ <text x="135" y="580" class="h2">O‘rganishni boshlang</text><text x="135" y="625" class="body mut">🌍  195 ta davlat haqida ma’lumot</text><text x="135" y="665" class="body mut">📍  Poytaxtlar va diqqatga sazovor joylar</text><text x="135" y="705" class="body mut">🧭  Qit’alar bo‘yicha qulay qidiruv</text>
+ <!-- stylized map illustration -->
+ <rect x="690" y="165" width="625" height="575" rx="28" fill="#EFF6FF" stroke="#D9E6FA"/>
+ <path d="M770 300l60-65 90 10 42 52-25 45-75 4-25 45-57-16-35-42z" fill="#93C5FD" stroke="#3B82F6" stroke-width="3"/>
+ <path d="M880 435l62 18 30 72-25 92-45 42-30-85 13-68z" fill="#60A5FA" stroke="#2563EB" stroke-width="3"/>
+ <path d="M1015 270l70-35 90 22 35 58-38 35-64-12-32 43-54-28-29-48z" fill="#A5B4FC" stroke="#6366F1" stroke-width="3"/>
+ <path d="M1070 390l75-20 65 45-10 100-55 80-58-36-40-83z" fill="#818CF8" stroke="#4F46E5" stroke-width="3"/>
+ <path d="M1205 500l45 12 20 45-25 30-44-25z" fill="#93C5FD" stroke="#3B82F6" stroke-width="3"/>
+ <g fill="#2563EB" stroke="#fff" stroke-width="5"><circle cx="920" cy="340" r="10"/><circle cx="1090" cy="320" r="10"/><circle cx="1130" cy="470" r="10"/></g>
+ <g class="sm" font-weight="700"><text x="825" y="215" class="blue">Shimoliy Amerika</text><text x="1065" y="205" class="blue">Yevropa</text><text x="1130" y="610" class="blue">Afrika</text></g>
+ <rect x="1000" y="660" width="275" height="48" rx="12" fill="#fff" stroke="#DCE7F8"/><circle cx="1027" cy="684" r="7" fill="#2563EB"/><text x="1045" y="690" class="sm">Xaritada joy tanlang</text>
+ <text x="95" y="830" class="xs mut">ATLAS.UZ • GEOGRAFIYANI O‘RGANISHNING YANGI USULI</text><text x="1280" y="830" class="xs mut">01 / 03</text>
+</g>
+<!-- Page 2 -->
+<rect y="900" width="1440" height="900" fill="#F5F8FF"/><rect x="55" y="938" width="1330" height="824" rx="28" fill="#fff" stroke="#DFE8F7"/>
+<g class="u">
+ <circle cx="105" cy="991" r="27" fill="#2563EB"/><path d="M91 991h28M105 977v28" stroke="#fff" stroke-width="4" stroke-linecap="round"/><text x="148" y="999" font-size="25" font-weight="800">ATLAS.UZ</text>
+ <text x="95" y="1080" class="h1">Interaktiv xarita</text><text x="95" y="1118" class="body mut">Hududni tanlang va u haqidagi ma’lumotlarni o‘rganing.</text>
+ <rect x="95" y="1150" width="900" height="475" rx="22" fill="#EAF2FF" stroke="#D5E3F8"/>
+ <path d="M175 1300l75-90 110 5 65 75-45 65-90 0-30 60-75-25-30-45z" fill="#93C5FD" stroke="#3B82F6" stroke-width="3"/>
+ <path d="M360 1430l70 10 35 80-25 70-50 5-40-75z" fill="#60A5FA" stroke="#2563EB" stroke-width="3"/>
+ <path d="M535 1240l100-60 125 28 55 70-50 55-100-20-50 45-70-50z" fill="#A5B4FC" stroke="#6366F1" stroke-width="3"/>
+ <path d="M640 1400l95-30 85 55-10 105-65 80-70-50-55-85z" fill="#818CF8" stroke="#4F46E5" stroke-width="3"/>
+ <path d="M835 1450l55 10 30 55-35 45-55-25z" fill="#93C5FD" stroke="#3B82F6" stroke-width="3"/>
+ <g fill="#2563EB" stroke="#fff" stroke-width="5"><circle cx="330" cy="1300" r="11"/><circle cx="620" cy="1275" r="11"/><circle cx="710" cy="1460" r="11"/></g>
+ <rect x="1025" y="1150" width="275" height="475" rx="22" class="card" filter="url(#sh)"/>
+ <text x="1060" y="1205" class="h2">Joy haqida</text><rect x="1060" y="1230" width="205" height="115" rx="14" fill="#EFF6FF"/><text x="1080" y="1270" class="sm blue" font-weight="700">TANLANGAN HUDUD</text><text x="1080" y="1310" font-size="26" font-weight="800">O‘zbekiston</text>
+ <text x="1060" y="1390" class="sm mut">Poytaxt</text><text x="1060" y="1418" class="body" font-weight="700">Toshkent</text><text x="1060" y="1465" class="sm mut">Qit’a</text><text x="1060" y="1493" class="body" font-weight="700">Osiyo</text><text x="1060" y="1540" class="sm mut">Hudud haqida</text><text x="1060" y="1570" class="sm">Ma’lumotlarni ko‘rish →</text>
+ <text x="95" y="1695" class="h2">Xaritadan foydalanish</text><text x="95" y="1730" class="sm mut">Qidiruv orqali davlat nomini toping yoki xaritadagi hududni bosing.</text>
+ <text x="95" y="1740" class="xs mut">ATLAS.UZ • XARITA</text><text x="1280" y="1740" class="xs mut">02 / 03</text>
+</g>
+<!-- Page 3 -->
+<rect y="1800" width="1440" height="900" fill="url(#bg)"/><rect x="55" y="1838" width="1330" height="824" rx="28" fill="#fff" stroke="#DFE8F7"/>
+<g class="u">
+ <circle cx="105" cy="1891" r="27" fill="#2563EB"/><path d="M91 1891h28M105 1877v28" stroke="#fff" stroke-width="4" stroke-linecap="round"/><text x="148" y="1899" font-size="25" font-weight="800">ATLAS.UZ</text>
+ <text x="95" y="1980" class="h1">Yangi joy qo‘shish</text><text x="95" y="2018" class="body mut">Xaritaga yangi geografik joy haqida ma’lumot kiriting.</text>
+ <rect x="95" y="2060" width="790" height="520" rx="22" class="card"/>
+ <text x="140" y="2120" class="h2">Joy ma’lumotlari</text>
+ <text x="140" y="2175" class="sm" font-weight="700">Joy yoki davlat nomi</text><rect x="140" y="2190" width="700" height="54" rx="12" fill="#F8FAFF" stroke="#DCE6F7"/><text x="162" y="2224" class="body mut">Masalan: Samarqand</text>
+ <text x="140" y="2290" class="sm" font-weight="700">Qit’a</text><rect x="140" y="2305" width="330" height="54" rx="12" fill="#F8FAFF" stroke="#DCE6F7"/><text x="162" y="2339" class="body">Osiyo</text><text x="435" y="2339" class="body mut">⌄</text>
+ <text x="510" y="2290" class="sm" font-weight="700">Joy turi</text><rect x="510" y="2305" width="330" height="54" rx="12" fill="#F8FAFF" stroke="#DCE6F7"/><text x="532" y="2339" class="body">Shahar</text><text x="805" y="2339" class="body mut">⌄</text>
+ <text x="140" y="2405" class="sm" font-weight="700">Qisqacha tavsif</text><rect x="140" y="2420" width="700" height="74" rx="12" fill="#F8FAFF" stroke="#DCE6F7"/><text x="162" y="2455" class="body mut">Joy haqida qisqa ma’lumot yozing...</text>
+ <rect x="140" y="2510" width="180" height="50" rx="13" class="btn"/><text x="174" y="2542" class="bt">Saqlash</text><text x="350" y="2542" class="sm mut">Bekor qilish</text>
+ <rect x="925" y="2060" width="375" height="520" rx="22" fill="#1E40AF"/>
+ <circle cx="1112" cy="2220" r="105" fill="#2563EB" stroke="#BFDBFE" stroke-width="2"/><path d="M1112 2145c-42 0-70 30-70 68 0 55 70 110 70 110s70-55 70-110c0-38-28-68-70-68z" fill="#fff"/><circle cx="1112" cy="2213" r="24" fill="#2563EB"/>
+ <text x="975" y="2420" font-size="27" font-weight="800" fill="#fff">Har kuni yangi</text><text x="975" y="2455" font-size="27" font-weight="800" fill="#BFDBFE">joyni kashf eting!</text><text x="975" y="2510" font-size="17" fill="#E0EAFF">Bilim xaritadan boshlanadi.</text>
+ <text x="95" y="2620" class="xs mut">ATLAS.UZ • YANGI JOY FORMASI</text><text x="1280" y="2620" class="xs mut">03 / 03</text>
+</g>
+</svg>
